@@ -1,5 +1,4 @@
 
-- [Introduction to the Cloud](#introduction-to-the-cloud)
 - [Cloud computing](#cloud-computing)
 - [Explor Computing services](#explor-computing-services)
 - [Going Global](#going-global)
@@ -14,7 +13,6 @@
 
 
 
-# Introduction to the Cloud
 # Cloud computing
 # Explor Computing services
 # Going Global
