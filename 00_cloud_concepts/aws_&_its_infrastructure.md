@@ -28,6 +28,8 @@ AWS allows customers to **rent IT resources** instead of buying and maintaining 
 
 AWS infrastructure is designed to provide **high availability, fault tolerance, and low latency** across the globe.
 
+![AWS Region](AWS_region.png)
+
 ![Availability Zones](availability_zones.png)
 
 ---
